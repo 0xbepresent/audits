@@ -1,6 +1,12 @@
 # Security audits 
 
-## Audits in Pashov Audit Group
+## About me
+
+I started my security journey in Web2 bug bounties on HackerOne, where I developed a strong foundation in identifying real-world vulnerabilities. I later transitioned my focus fully into Web3, where I now work as a smart contract auditor across multiple platforms. This background gives me a broad security mindset.
+
+## Web3 Security Audits (Pashov Audit Group)
+
+28+ projects audited between Feb 2024 and Nov 2025, including:
 
 | Project         | Date          | Report                                         |
 | -------         | ----          | ------                                         |
@@ -33,7 +39,7 @@
 | REDACTED        | Nov 2025      | - |
 | REDACTED        | Nov 2025      | - |
 
-## Contests
+## Web3 Security Contests
 
 ### Code4rena
 
@@ -56,9 +62,9 @@
 - [Findings in Codehawks](codehawks/README.md)
 - https://profiles.cyfrin.io/u/0xbepresent
 
-# About me
+## Web2 Security (HackerOne Background)
 
-- Smart contract auditor on [multiple platforms](https://github.com/0xbepresent/audits)
-- Background in [web2 security](https://hackerone.com/0xbepresent?type=user) and programming
+- Early career bug bounty work across public private programs (including Shopify and Imgur).
+- https://hackerone.com/0xbepresent
 
 If you need security consultancy, feel free to reach out to me at [https://x.com/0xbepresent](https://x.com/0xbepresent).
