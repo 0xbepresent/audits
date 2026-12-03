@@ -43,7 +43,7 @@ I started my security journey in Web2 bug bounties on HackerOne, where I develop
 
 | Project         | Date          | Details / Report |
 | -------         | ----          | ------           |
-| Plainshift  | Mar 2025 | [Ekubo](https://315464330-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FTLfgXtzlwI2fzDVFEifT%2Fuploads%2FwOLy0F8Kln2qG2ZFyc3V%2FEkubo%20EVM%20Deployment%20Plainshift%20Audit.pdf?alt=media&token=8c3c0b43-5537-441d-a5a1-f5fabad3cb77](https://docs.ekubo.org/assets/Ekubo%20EVM%20Deployment%20Plainshift%20Audit.pdf)) - The V2 deployment: core, periphery and the Oracle extension |
+| Plainshift  | Mar 2025 | [Ekubo EVM Deployment](https://315464330-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FTLfgXtzlwI2fzDVFEifT%2Fuploads%2FwOLy0F8Kln2qG2ZFyc3V%2FEkubo%20EVM%20Deployment%20Plainshift%20Audit.pdf?alt=media&token=8c3c0b43-5537-441d-a5a1-f5fabad3cb77](https://docs.ekubo.org/assets/Ekubo%20EVM%20Deployment%20Plainshift%20Audit.pdf)) |
 | BailSecurity    | Dec 2024      | Independent solo audit engagement|
 
 ## Web3 Security Contests
